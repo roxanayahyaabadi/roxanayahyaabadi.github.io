@@ -127,7 +127,26 @@ button, input, select, textarea {
 <section id="experience"><div class="eyebrow">02 / Experience</div><h2>Engineering & research background</h2><div class="timeline"><div class="row"><div class="muted">Current role</div><div><strong>Postdoctoral Associate · Western University</strong><p>Applied AI research, computer vision and machine learning.</p></div></div><div class="row"><div class="muted">Doctoral research</div><div><strong>PhD · Electrical & Computer Engineering · Western University</strong><p>Intelligent perception, deep learning and applied computer vision.</p></div></div><div class="row"><div class="muted">Applied research</div><div><strong>National Research Council Canada</strong><p>Multisensor systems and robotics engineering.</p></div></div><div class="row"><div class="muted">Earlier engineering</div><div><strong>Industrial instrumentation & embedded systems</strong><p>Engineering experience spanning industrial systems and hardware-oriented implementation.</p></div></div></div></section>
 <section id="skills"><div class="eyebrow">03 / Technical toolkit</div><h2>Skills & technologies</h2><div class="skillbox"><article><h3>Machine learning</h3><p>Python, PyTorch, deep learning, GNNs, transformers, model evaluation, knowledge distillation</p></article><article><h3>Perception & geometry</h3><p>Computer vision, OpenCV, 3D object detection, camera calibration, multi-view and temporal perception</p></article><article><h3>Engineering systems</h3><p>Linux, Git, CUDA, ROS/ROS2, Azure OpenAI, embedded systems and FPGA</p></article></div></section>
 <section id="research"><div class="eyebrow">04 / Research</div><h2>Publications & recognition</h2><div class="timeline"><div class="row"><div class="muted">Research areas</div><div><strong>Intelligent transportation, computer vision and applied machine learning</strong><p>Research contributions across peer-reviewed journals and conferences.</p></div></div><!-- Add verified publication citations, DOI links and award details here. --></div></section>
-<section id="contact"><div class="contact"><div class="eyebrow">05 / Connect</div><h2>Interested in collaborating?</h2><p>I am interested in opportunities in applied AI, computer vision, machine learning, intelligent perception and research engineering.</p><div class="actions"><a class="button primary" href="https://github.com/roxanayahyaabadi">Visit my GitHub ↗</a><!-- Add verified LinkedIn and professional email links here. --></div></div></section></main><footer><div class="wrap">© 2026 Roksana Yahyaabadi · AI Research & Engineering · Illustrations are conceptual, not experimental results.</div></footer>
+<section id="contact"><div class="contact"><div class="eyebrow">05 / Connect</div><h2>Interested in collaborating?</h2><p>I am interested in opportunities in applied AI, computer vision, machine learning, intelligent perception and research engineering.</p><div class="actions"><a class="button primary" href="https://github.com/roxanayahyaabadi">Visit my GitHub ↗</a>
+<a class="button" href="mailto:ryahyaab@uwo.ca">
+    ✉ Western Email
+</a>
+
+<a class="button" href="mailto:roxana.yahyaabadi@gmail.com">
+    ✉ Personal Email
+</a>
+
+<div class="contact-emails">
+    <p>Western University:
+        <a href="mailto:ryahyaab@uwo.ca">ryahyaab@uwo.ca</a>
+    </p>
+    <p>Personal:
+        <a href="mailto:roxana.yahyaabadi@gmail.com">
+            roxana.yahyaabadi@gmail.com
+        </a>
+    </p>
+</div>
+</div></div></section></main><footer><div class="wrap">© 2026 Roksana Yahyaabadi · AI Research & Engineering · Illustrations are conceptual, not experimental results.</div></footer>
 <script>
 const theme=document.getElementById('theme');theme.addEventListener('click',()=>{const light=document.documentElement.dataset.theme==='light';document.documentElement.dataset.theme=light?'dark':'light';theme.textContent=light?'Light mode':'Dark mode';});
 const filters=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('[data-category]')];filters.forEach(button=>button.addEventListener('click',()=>{filters.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));let count=0;cards.forEach(card=>{card.hidden=button.dataset.filter!=='all'&&!card.dataset.category.split(' ').includes(button.dataset.filter);if(!card.hidden)count++;});document.getElementById('filter-status').textContent=`${count} project${count===1?'':'s'} shown`;}));
