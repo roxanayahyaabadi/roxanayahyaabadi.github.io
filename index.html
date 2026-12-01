@@ -53,6 +53,24 @@ h1, h2, h3, h4, .brand {
     }
 }
 
+
+.introduction-art {
+    padding: 0;
+    overflow: hidden;
+    border-radius: 20px;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    background: #050b16;
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.08);
+}
+
+.introduction-gif {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 19px;
+}
+
 </style>
 
 <!-- CUSTOM FONTS START -->
@@ -88,7 +106,13 @@ button, input, select, textarea {
     <h1>Roksana<br>Yahyaabadi <small>PhD</small></h1>
 </div>
 <div class="lead">Computer vision, machine learning & intelligent perception systems</div><p>I develop applied AI systems at the intersection of deep learning, geometric perception, temporal reasoning and engineering. Currently a Postdoctoral Associate at Western University.</p><div class="actions"><a class="button primary" href="#projects">Explore my projects</a><a class="button" href="https://github.com/roxanayahyaabadi">GitHub ↗</a><!-- Add a resume link here after uploading a public-safe PDF. --></div></div>
-<div class="hero-art"><div class="caption">Concept illustration / perception & reasoning</div><svg viewBox="0 0 400 295" role="img" aria-label="Conceptual diagram connecting sensor observations, geometric perception and temporal reasoning"><defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#375268"/></pattern><linearGradient id="g" x2="1" y2="1"><stop stop-color="#71e4dc"/><stop offset="1" stop-color="#8198ef"/></linearGradient></defs><rect width="400" height="295" rx="12" fill="url(#dots)"/><g fill="none" stroke="#36566d" stroke-width="1"><path d="M48 220L200 145 352 220 200 282Z M85 238L238 163 M125 258L278 183 M162 273L318 203 M85 203L238 266 M124 184L278 246 M161 164L318 230"/></g><g stroke="url(#g)" stroke-width="2" fill="#71e4dc" fill-opacity=".1"><path d="M146 162L218 126 272 151 199 188Z M146 162V102L218 67 272 92V151 M146 102L199 128 272 92 M199 128V188 M218 67V126"/><path d="M62 196L106 174 132 187 88 209Z M62 196V163L106 141 132 154V187 M62 163L88 176 132 154 M88 176V209"/><path d="M280 216L322 195 350 209 307 230Z M280 216V180L322 159 350 173V209 M280 180L307 194 350 173 M307 194V230"/></g><g stroke="#a6baff" fill="none" stroke-dasharray="4 5"><path d="M200 34L200 82 M200 34L90 145 M200 34L320 162"/></g><circle cx="200" cy="34" r="8" fill="#a6baff"/><g font-size="11" fill="#c7d8e7" font-family="system-ui"><text x="214" y="30">Temporal context</text><text x="18" y="247">Observation</text><text x="145" y="202">3D perception</text><text x="278" y="251">Prediction</text></g></svg></div></div>
+
+<div class="hero-art introduction-art">
+    <img src="assets/images/Introduction.gif"
+         alt="Conceptual visualization of autonomous driving, 3D object detection and driver monitoring"
+         class="introduction-gif">
+</div>
+</div>
 <div class="strip"><div><strong>PhD · Electrical & Computer Engineering</strong><span>Western University</span></div><div><strong>AI & 3D Computer Vision</strong><span>Research and implementation</span></div><div><strong>Academic + applied R&D</strong><span>Engineering, research and collaboration</span></div></div>
 <section id="projects"><div class="section-head"><div class="eyebrow">01 / Selected work</div><h2>Research & engineering projects</h2><p>Explore my work across perception, learning algorithms and intelligent systems.</p></div><div class="filters" aria-label="Filter projects"><button type="button" data-filter="all" aria-pressed="true">All projects</button><button type="button" data-filter="vision" aria-pressed="false">Computer vision</button><button type="button" data-filter="graph" aria-pressed="false">Graph learning</button><button type="button" data-filter="systems" aria-pressed="false">AI systems</button></div><div class="grid" id="project-grid">
 <article class="card" data-category="vision"><div class="visual"><div class="caption">Concept schematic</div><svg viewBox="0 0 420 150" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g font-family="system-ui" font-size="11" fill="#c4d6e8" text-anchor="middle"><path d="M102 40L159 75" stroke="#7b9ab8" stroke-width="1.6" fill="none"/><circle cx="159" cy="75" r="2" fill="#a6baff"/><path d="M102 75L159 75" stroke="#7b9ab8" stroke-width="1.6" fill="none"/><circle cx="159" cy="75" r="2" fill="#a6baff"/><path d="M102 110L159 75" stroke="#7b9ab8" stroke-width="1.6" fill="none"/><circle cx="159" cy="75" r="2" fill="#a6baff"/><path d="M257 75L305 75" stroke="#7b9ab8" stroke-width="1.6" fill="none"/><circle cx="305" cy="75" r="2" fill="#a6baff"/><rect x="12" y="26" width="90" height="27" rx="8" fill="#14283b" stroke="#8099e3"/><text x="57.0" y="43.5">View A</text><rect x="12" y="61" width="90" height="27" rx="8" fill="#14283b" stroke="#8099e3"/><text x="57.0" y="78.5">View B</text><rect x="12" y="96" width="90" height="27" rx="8" fill="#14283b" stroke="#8099e3"/><text x="57.0" y="113.5">View C</text><rect x="159" y="55" width="98" height="40" rx="8" fill="#14283b" stroke="#71e4dc"/><text x="208.0" y="79.0">Reliability</text><rect x="305" y="55" width="104" height="40" rx="8" fill="#14283b" stroke="#71e4dc"/><text x="357.0" y="79.0">3D output</text></g></svg></div><div class="content"><div class="project-type">3D perception</div><h3>UAC-MV3D</h3><p><strong style="color:var(--ink)">Robust camera-only 3D object detection</strong></p><p>Uncertainty-aware multi-view fusion for perception under degraded camera observations.</p><div class="tags"><span class="tag">PyTorch</span><span class="tag">Transformers</span><span class="tag">Multi-view fusion</span><span class="tag">3D detection</span></div><details><summary>Technical overview</summary><p>Investigating how view-level reliability can inform feature aggregation when some camera observations become unreliable.</p></details></div></article>
