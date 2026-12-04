@@ -150,22 +150,31 @@ button, input, select, textarea {
 .award-kicker{font-size:.73rem;font-weight:750;text-transform:uppercase;letter-spacing:.18em;color:var(--accent);}
 .award-section h3{font-size:clamp(1.65rem,3vw,2.25rem);margin:7px 0 19px;}
 .award-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
-.award-card{--award-tone:#f1ce82;position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:64px minmax(0,1fr);gap:17px;padding:24px;border:1px solid color-mix(in srgb,var(--award-tone) 42%,var(--line));border-radius:16px;background:linear-gradient(130deg,color-mix(in srgb,var(--award-tone) 8%,var(--panel)),var(--panel) 75%);transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease;}
+.award-card{--award-tone:#f1ce82;position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:64px minmax(0,1fr);gap:17px;padding:24px;border:1px solid color-mix(in srgb,var(--award-tone) 42%,var(--line));border-radius:16px;background:linear-gradient(130deg,color-mix(in srgb,var(--award-tone) 8%,var(--panel)),var(--panel) 75%);}
 .award-bronze{--award-tone:#e4a582;}
 html[data-theme="light"] .award-gold{--award-tone:#87600f;}
 html[data-theme="light"] .award-bronze{--award-tone:#975132;}
-.award-symbol{width:64px;height:64px;display:grid;place-items:center;color:var(--award-tone);border:1px solid color-mix(in srgb,var(--award-tone) 42%,var(--line));border-radius:16px;background:color-mix(in srgb,var(--award-tone) 10%,var(--panel));transition:transform .28s ease;}
+.award-symbol{width:64px;height:64px;display:grid;place-items:center;color:var(--award-tone);border:1px solid color-mix(in srgb,var(--award-tone) 42%,var(--line));border-radius:16px;background:color-mix(in srgb,var(--award-tone) 10%,var(--panel));}
 .award-symbol svg{width:38px;height:38px;}
 .award-body{min-width:0;}
 .award-badge{display:inline-block;color:var(--award-tone);font-size:.72rem;font-weight:700;letter-spacing:.02em;}
 .award-body h4{font-size:clamp(1.35rem,2.5vw,1.75rem);line-height:1.2;margin:8px 0 7px;color:var(--ink);font-weight:700;}
 .award-venue{font-size:.9rem;color:var(--award-tone);font-weight:650;margin:0 0 10px;}
 .award-detail{font-size:.85rem;line-height:1.6;color:var(--muted);margin:0;}
-@media(hover:hover) and (pointer:fine){.award-card:hover{transform:translateY(-4px);border-color:var(--award-tone);box-shadow:0 10px 28px color-mix(in srgb,var(--award-tone) 13%,transparent);}.award-card:hover .award-symbol{transform:scale(1.06);}}
+
 @media(max-width:760px){.award-grid{grid-template-columns:1fr;}}
 @media(max-width:420px){.award-card{grid-template-columns:1fr;padding:18px;gap:12px;}.award-symbol{width:52px;height:52px;}.award-symbol svg{width:31px;height:31px;}}
-@media(prefers-reduced-motion:reduce){.award-card,.award-symbol{transition:none!important;transform:none!important;}}
+@media(prefers-reduced-motion:reduce){.award-card,.award-symbol{transform:none!important;}}
+
+.award-card,
+.award-symbol {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    cursor: default;
+}
 </style>
+
 <!-- PORTFOLIO AWARDS CSS END -->
 </head>
 <body><a class="skip" href="#main">Skip to content</a><header class="nav"><div class="wrap"><a class="brand" href="#main">RY / AI</a><nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#contact">Contact</a><button id="theme" type="button" aria-label="Switch color theme">Light mode</button></nav></div></header>
