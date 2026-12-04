@@ -102,6 +102,48 @@ button, input, select, textarea {
 .portfolio-results strong{display:block;color:var(--accent);font-size:clamp(1rem,2vw,1.5rem);font-weight:800;line-height:1.35;overflow-wrap:anywhere;}
 .portfolio-results span{display:block;color:var(--muted);font-size:.7rem;line-height:1.35;}
 </style>
+<!-- PORTFOLIO PUBLICATIONS CSS START -->
+<style>
+.pub-section {margin: 30px 0 12px;}
+.pub-top {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;margin-bottom:26px;}
+.pub-kicker {font-size:.73rem;text-transform:uppercase;letter-spacing:.18em;font-weight:750;color:var(--accent);}
+.pub-intro {margin:4px 0 0;font-size:.88rem;color:var(--muted);}
+.pub-year-group {margin:0 0 28px;}
+.pub-year {display:flex;align-items:center;gap:15px;color:var(--secondary);font-size:1.55rem;margin:0 0 13px;}
+.pub-year::after {content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--line),transparent);}
+.pub-list {list-style:none;padding:0;margin:0;display:grid;gap:12px;}
+.pub-card {position:relative;display:grid;grid-template-columns:48px minmax(0,1fr);gap:17px;padding:22px;border:1px solid var(--line);border-radius:15px;background:var(--panel);transition:transform .26s ease,border-color .26s ease,box-shadow .26s ease;}
+.pub-featured {border-inline-start:3px solid var(--accent);}
+.pub-icon {display:grid;place-items:center;width:46px;height:46px;border-radius:13px;background:color-mix(in srgb,var(--accent) 9%,var(--panel));border:1px solid var(--line);color:var(--accent);}
+.pub-icon svg {width:23px;height:23px;}
+.pub-main {min-width:0;}
+.pub-meta {display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:.75rem;font-weight:650;}
+.pub-year-badge,.pub-feature-badge {display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border:1px solid var(--line);border-radius:100px;}
+.pub-year-badge {color:var(--secondary);}
+.pub-platform {color:var(--muted);}
+.pub-feature-badge {color:var(--accent);border-color:color-mix(in srgb,var(--accent) 42%,var(--line));background:color-mix(in srgb,var(--accent) 7%,var(--panel));}
+.pub-feature-badge svg {width:13px;height:13px;}
+.pub-title {font-size:clamp(1.3rem,2.3vw,1.65rem);line-height:1.25;letter-spacing:0;margin:9px 0 6px;font-weight:700;}
+.pub-title a {color:var(--ink);text-decoration:none;transition:color .2s ease;overflow-wrap:anywhere;}
+.pub-title a:focus-visible {color:var(--accent);}
+.pub-tags {font-size:.8rem;color:var(--muted);margin:0 0 14px;}
+.pub-links {display:flex;gap:8px;flex-wrap:wrap;}
+.pub-link {display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;max-width:100%;padding:8px 12px;border:1px solid var(--line);border-radius:9px;color:var(--ink);font-size:.82rem;font-weight:650;text-decoration:none;transition:background .2s ease,border-color .2s ease,transform .2s ease,color .2s ease;}
+.pub-link svg {flex-shrink:0;width:16px;height:16px;}
+.pub-link svg:last-child {width:14px;height:14px;color:var(--muted);}
+.pub-link-primary {color:var(--accent);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));background:color-mix(in srgb,var(--accent) 6%,var(--panel));}
+.pub-card:focus-within {border-color:var(--accent);}
+.pub-link:focus-visible {border-color:var(--accent);}
+@media (hover:hover) and (pointer:fine) {
+ .pub-card:hover {transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 55%,var(--line));box-shadow:0 9px 26px color-mix(in srgb,var(--accent) 9%,transparent);}
+ .pub-title a:hover {color:var(--accent);text-decoration:none;}
+ .pub-link:hover {border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--panel));color:var(--accent);text-decoration:none;transform:translateY(-1px);}
+}
+.pub-link:active {transform:scale(.98);}
+@media(max-width:550px) {.pub-card{grid-template-columns:minmax(0,1fr);padding:16px;gap:9px;}.pub-icon{width:36px;height:36px;}.pub-icon svg{width:19px;height:19px;}.pub-title{font-size:1.35rem;}.pub-top{align-items:flex-start;}}
+@media(prefers-reduced-motion:reduce){.pub-card,.pub-title a,.pub-link{transition:none!important;transform:none!important;}}
+</style>
+<!-- PORTFOLIO PUBLICATIONS CSS END -->
 </head>
 <body><a class="skip" href="#main">Skip to content</a><header class="nav"><div class="wrap"><a class="brand" href="#main">RY / AI</a><nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#contact">Contact</a><button id="theme" type="button" aria-label="Switch color theme">Light mode</button></nav></div></header>
 <main id="main" class="wrap"><div class="hero"><div><div class="eyebrow">AI research & engineering · Canada</div>
@@ -262,7 +304,105 @@ button, input, select, textarea {
 </div><p id="filter-status" role="status" class="muted" style="font-size:.85rem">8 projects shown</p></section>
 <section id="experience"><div class="eyebrow">02 / Experience</div><h2>Engineering & research background</h2><div class="timeline"><div class="row"><div class="muted">Current role</div><div><strong>Postdoctoral Associate · Western University</strong><p>Applied AI research, computer vision and machine learning.</p></div></div><div class="row"><div class="muted">Doctoral research</div><div><strong>PhD · Electrical & Computer Engineering · Western University</strong><p>Intelligent perception, deep learning and applied computer vision.</p></div></div><div class="row"><div class="muted">Applied research</div><div><strong>National Research Council Canada</strong><p>Multisensor systems and robotics engineering.</p></div></div><div class="row"><div class="muted">Earlier engineering</div><div><strong>Industrial instrumentation & embedded systems</strong><p>Engineering experience spanning industrial systems and hardware-oriented implementation.</p></div></div></div></section>
 <section id="skills"><div class="eyebrow">03 / Technical toolkit</div><h2>Skills & technologies</h2><div class="skillbox"><article><h3>Machine learning</h3><p>Python, PyTorch, deep learning, GNNs, transformers, model evaluation, knowledge distillation</p></article><article><h3>Perception & geometry</h3><p>Computer vision, OpenCV, 3D object detection, camera calibration, multi-view and temporal perception</p></article><article><h3>Engineering systems</h3><p>Linux, Git, CUDA, ROS/ROS2, Azure OpenAI, embedded systems and FPGA</p></article></div></section>
-<section id="research"><div class="eyebrow">04 / Research</div><h2>Publications & recognition</h2><div class="timeline"><div class="row"><div class="muted">Research areas</div><div><strong>Intelligent transportation, computer vision and applied machine learning</strong><p>Research contributions across peer-reviewed journals and conferences.</p></div></div><!-- Add verified publication citations, DOI links and award details here. --></div></section>
+<section id="research"><div class="eyebrow">04 / Research</div><h2>Publications & recognition</h2>
+<!-- PORTFOLIO PUBLICATIONS START -->
+<div class="pub-section">
+<div class="pub-top"><div><div class="pub-kicker">Research library</div>
+<p class="pub-intro">9 listed works · 2022–2026</p></div>
+<a class="pub-link" href="https://scholar.google.ca/citations?user=ov9arnIAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m2 10 10-5 10 5-10 5zM6 12v5c3 3 9 3 12 0v-5M22 10v7"/></svg><span>Google Scholar profile</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 5h6v6M19 5l-9 9"/><path d="M19 13v6H5V5h6"/></svg></a>
+</div>
+<div class="pub-year-group" aria-labelledby="pub-year-2026">
+<h3 class="pub-year" id="pub-year-2026">2026</h3><ol class="pub-list">
+<li class="pub-card pub-featured">
+<span class="pub-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg></span><div class="pub-main">
+<div class="pub-meta"><span class="pub-year-badge">2026</span><span class="pub-platform">IEEE Xplore</span>
+<span class="pub-feature-badge"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg> Featured research</span>
+</div>
+<h4 class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/11645335" target="_blank" rel="noopener noreferrer">Saliency-Guided Knowledge Distillation for Driver-Aware Salient Object Detection</a></h4>
+<p class="pub-tags">Knowledge distillation · Salient object detection · Driver attention</p><div class="pub-links">
+<a class="pub-link pub-link-primary" href="https://ieeexplore.ieee.org/abstract/document/11645335" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg><span>IEEE Xplore</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 5h6v6M19 5l-9 9"/><path d="M19 13v6H5V5h6"/></svg></a>
+<a class="pub-link" href="https://scholar.google.ca/citations?view_op=view_citation&amp;hl=en&amp;user=ov9arnIAAAAJ&amp;citation_for_view=ov9arnIAAAAJ:W7OEmFMy1HYC" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m2 10 10-5 10 5-10 5zM6 12v5c3 3 9 3 12 0v-5M22 10v7"/></svg><span>Google Scholar</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 5h6v6M19 5l-9 9"/><path d="M19 13v6H5V5h6"/></svg></a>
+</div></div></li>
+<li class="pub-card pub-featured">
+<span class="pub-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg></span><div class="pub-main">
+<div class="pub-meta"><span class="pub-year-badge">2026</span><span class="pub-platform">IEEE Xplore</span>
+<span class="pub-feature-badge"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg> Featured research</span>
+</div>
+<h4 class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/11617298" target="_blank" rel="noopener noreferrer">Driver Gaze Zone Estimation Using Multi-Head Attention Graph Neural Network</a></h4>
+<p class="pub-tags">Graph neural networks · Multi-head attention · Driver monitoring</p><div class="pub-links">
+<a class="pub-link pub-link-primary" href="https://ieeexplore.ieee.org/abstract/document/11617298" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg><span>IEEE Xplore</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 5h6v6M19 5l-9 9"/><path d="M19 13v6H5V5h6"/></svg></a>
+</div></div></li>
+<li class="pub-card">
+<span class="pub-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg></span><div class="pub-main">
+<div class="pub-meta"><span class="pub-year-badge">2026</span><span class="pub-platform">ScienceDirect</span>
+</div>
+<h4 class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0950705126012955" target="_blank" rel="noopener noreferrer">A survey on audio–visual large language models</a></h4>
+<p class="pub-tags">Audio–visual learning · Large language models · Multimodal AI</p><div class="pub-links">
+<a class="pub-link pub-link-primary" href="https://www.sciencedirect.com/science/article/pii/S0950705126012955" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg><span>ScienceDirect</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 5h6v6M19 5l-9 9"/><path d="M19 13v6H5V5h6"/></svg></a>
+</div></div></li>
+</ol></div>
+<div class="pub-year-group" aria-labelledby="pub-year-2025">
+<h3 class="pub-year" id="pub-year-2025">2025</h3><ol class="pub-list">
+<li class="pub-card pub-featured">
+<span class="pub-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg></span><div class="pub-main">
+<div class="pub-meta"><span class="pub-year-badge">2025</span><span class="pub-platform">OpenReview</span>
+<span class="pub-feature-badge"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg> Featured research</span>
+</div>
+<h4 class="pub-title"><a href="https://openreview.net/pdf?id=IOtvYkmbVt" target="_blank" rel="noopener noreferrer">ManeuverVLM: A Novel Multimodal Fusion of Scene Images and Temporal Signals for Maneuver Prediction</a></h4>
+<p class="pub-tags">Vision-language models · Temporal modeling · Automotive AI</p><div class="pub-links">
+<a class="pub-link pub-link-primary" href="https://openreview.net/pdf?id=IOtvYkmbVt" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg><span>Read PDF</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 5h6v6M19 5l-9 9"/><path d="M19 13v6H5V5h6"/></svg></a>
+<a class="pub-link" href="https://scholar.google.ca/citations?view_op=view_citation&amp;hl=en&amp;user=ov9arnIAAAAJ&amp;citation_for_view=ov9arnIAAAAJ:zYLM7Y9cAGgC" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m2 10 10-5 10 5-10 5zM6 12v5c3 3 9 3 12 0v-5M22 10v7"/></svg><span>Google Scholar</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 5h6v6M19 5l-9 9"/><path d="M19 13v6H5V5h6"/></svg></a>
+</div></div></li>
+<li class="pub-card">
+<span class="pub-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg></span><div class="pub-main">
+<div class="pub-meta"><span class="pub-year-badge">2025</span><span class="pub-platform">IEEE Xplore</span>
+</div>
+<h4 class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/11129867" target="_blank" rel="noopener noreferrer">Efficient 2-D/3-D Gaze Estimation Using TGGNet: A Transformer Graph Approach</a></h4>
+<p class="pub-tags">2D/3D gaze estimation · Transformers · Graph learning</p><div class="pub-links">
+<a class="pub-link pub-link-primary" href="https://ieeexplore.ieee.org/abstract/document/11129867" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg><span>IEEE Xplore</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 5h6v6M19 5l-9 9"/><path d="M19 13v6H5V5h6"/></svg></a>
+</div></div></li>
+<li class="pub-card">
+<span class="pub-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg></span><div class="pub-main">
+<div class="pub-meta"><span class="pub-year-badge">2025</span><span class="pub-platform">arXiv</span>
+</div>
+<h4 class="pub-title"><a href="https://arxiv.org/pdf/2508.08034" target="_blank" rel="noopener noreferrer">Deep Learning-Based Analysis of Power Consumption in Gasoline, Electric, and Hybrid Vehicles</a></h4>
+<p class="pub-tags">Deep learning · Vehicle energy consumption · Time-series analysis</p><div class="pub-links">
+<a class="pub-link pub-link-primary" href="https://arxiv.org/pdf/2508.08034" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg><span>View preprint</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 5h6v6M19 5l-9 9"/><path d="M19 13v6H5V5h6"/></svg></a>
+</div></div></li>
+</ol></div>
+<div class="pub-year-group" aria-labelledby="pub-year-2023">
+<h3 class="pub-year" id="pub-year-2023">2023</h3><ol class="pub-list">
+<li class="pub-card">
+<span class="pub-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg></span><div class="pub-main">
+<div class="pub-meta"><span class="pub-year-badge">2023</span><span class="pub-platform">IEEE Xplore</span>
+</div>
+<h4 class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/10233871" target="_blank" rel="noopener noreferrer">An Explainable Attention Zone Estimation for Level 3 Autonomous Driving</a></h4>
+<p class="pub-tags">Explainable AI · Attention estimation · Automated driving</p><div class="pub-links">
+<a class="pub-link pub-link-primary" href="https://ieeexplore.ieee.org/abstract/document/10233871" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg><span>IEEE Xplore</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 5h6v6M19 5l-9 9"/><path d="M19 13v6H5V5h6"/></svg></a>
+</div></div></li>
+<li class="pub-card">
+<span class="pub-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg></span><div class="pub-main">
+<div class="pub-meta"><span class="pub-year-badge">2023</span><span class="pub-platform">IEEE Xplore</span>
+</div>
+<h4 class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/10190861" target="_blank" rel="noopener noreferrer">Skeleton-based driver action recognition using ResGGCNN</a></h4>
+<p class="pub-tags">Skeleton-based learning · Action recognition · Driver behavior</p><div class="pub-links">
+<a class="pub-link pub-link-primary" href="https://ieeexplore.ieee.org/abstract/document/10190861" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg><span>IEEE Xplore</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 5h6v6M19 5l-9 9"/><path d="M19 13v6H5V5h6"/></svg></a>
+</div></div></li>
+</ol></div>
+<div class="pub-year-group" aria-labelledby="pub-year-2022">
+<h3 class="pub-year" id="pub-year-2022">2022</h3><ol class="pub-list">
+<li class="pub-card">
+<span class="pub-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg></span><div class="pub-main">
+<div class="pub-meta"><span class="pub-year-badge">2022</span><span class="pub-platform">ScienceDirect</span>
+</div>
+<h4 class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0030402622005058" target="_blank" rel="noopener noreferrer">Robust and optimum color image watermarking method based on a combination of DWT and DCT</a></h4>
+<p class="pub-tags">Image processing · Digital watermarking · DWT/DCT</p><div class="pub-links">
+<a class="pub-link pub-link-primary" href="https://www.sciencedirect.com/science/article/pii/S0030402622005058" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg><span>ScienceDirect</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 5h6v6M19 5l-9 9"/><path d="M19 13v6H5V5h6"/></svg></a>
+</div></div></li>
+</ol></div>
+</div>
+<!-- PORTFOLIO PUBLICATIONS END -->
+<div class="timeline"><div class="row"><div class="muted">Research areas</div><div><strong>Intelligent transportation, computer vision and applied machine learning</strong><p>Research contributions across peer-reviewed journals and conferences.</p></div></div></div></section>
 <section id="contact"><div class="contact"><div class="eyebrow">05 / Connect</div><h2>Interested in collaborating?</h2><p>I am interested in opportunities in applied AI, computer vision, machine learning, intelligent perception and research engineering.</p><div class="actions"><a class="button primary" href="https://github.com/roxanayahyaabadi">Visit my GitHub ↗</a>
 <a class="button" href="mailto:ryahyaab@uwo.ca">
     ✉ Western Email
