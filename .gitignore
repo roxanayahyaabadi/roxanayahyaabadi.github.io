@@ -1,0 +1,6 @@
+
+# Local website backups and previews
+index.before-*.html
+index.font-backup.html
+index.html.backup
+font-preview.html
